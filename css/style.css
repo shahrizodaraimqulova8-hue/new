@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: rgb(38, 43, 147);
+}
+section{
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    width: 100%;
+}
+nav{
+    margin-left: 80px;
+}
+nav h1{
+    color: #dc5361;
+    display: inline-block;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 20px 30px;
+}
+nav ul{
+  display: inline-block;
+  float: right;
+  margin-right: 50px;
+  margin-top: 20px;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin-right: 30px;
+}
+nav ul li a{
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 20px;
+}
+nav ul li::after{
+    content: '';
+    width: 100%;
+    height: 0px ;
+    display: block;
+    background: #dc5361;
+    margin-top: 10px;
+}
+nav ul li:hover::after{
+    height: 4px;
+    transition: 0.5s;
+}
+nav ul li:first-child::after{
+    height: 4px;
+}
+.images{
+   width: 50px; 
+}
+div{
+    margin-top: 200px;
+    text-align: center;
+    color: #e34c5b;
+}
+div h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+div button{
+    width: 180px;
+    height: 45px;
+    font-size: 20px;
+    color: #ca3342;
+    background: transparent;
+    border: 4px solid #ca3342;
+    border-radius: 20px;
+    margin-right: 20px;
+    margin-inline: 20px;
+}
+div button:hover{
+    background: #ca3342;
+    color: #fff;
+    transition: 0.5s;
+}
